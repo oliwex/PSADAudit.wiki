@@ -76,6 +76,6 @@ function Get-COMPUTERInformation {
     $computerOutput 
 }
 ```
-
+* Type - Private
 * Input
 * Output - PSCustomObject with information of computer from ActiveDirectory
