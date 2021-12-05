@@ -28,7 +28,7 @@ function Add-WordChart {
     }
 }
 ```
-
+* Type - Private
 * Input
    * $chartType - type of chart
    * $chartData - data provided into chart
