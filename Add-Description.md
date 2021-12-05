@@ -48,6 +48,6 @@ function Add-Description
 ```
 
 * Input
- * $pathToDescription - path to file where there is information about Active Directory Attributes
- * $descriptionType - name of section where the description for this section exists
+   * $pathToDescription - path to file where there is information about Active Directory Attributes
+   * $descriptionType - name of section where the description for this section exists
 * Output - Description of section
