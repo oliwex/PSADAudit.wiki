@@ -22,7 +22,7 @@ function Get-COMPUTERAcl {
     }
 }
 ```
-
+* Type - Private
 * Input
    * $computerPath - distinguished name for computer in AD
 * Output - PsCustomObject with information about ACL Object
