@@ -50,3 +50,4 @@ function Get-GraphImage {
    * $leaf - leaf of image
    * $pathToImage - PAth to image where the .vz image of graph will be stored
 * Output
+   * $imagePath - path to image with graph
